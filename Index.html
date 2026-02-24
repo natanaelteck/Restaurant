@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Urban Bites - FullStack</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Urban Bites 🍔</h1>
+
+<div id="login">
+    <h3>Login</h3>
+    <input type="text" id="username" placeholder="Usuário">
+    <input type="password" id="password" placeholder="Senha">
+    <button onclick="login()">Login</button>
+</div>
+
+<section class="products">
+    <div class="card">
+        <h3>Hambúrguer Supreme</h3>
+        <span>34.90</span>
+        <button onclick="add('Hambúrguer Supreme',34.90)">Adicionar</button>
+    </div>
+    <div class="card">
+        <h3>Pizza Pepperoni</h3>
+        <span>49.90</span>
+        <button onclick="add('Pizza Pepperoni',49.90)">Adicionar</button>
+    </div>
+</section>
+
+<h3>Carrinho</h3>
+<ul id="cartItems"></ul>
+<button onclick="checkout()">Finalizar Pedido</button>
+
+<script src="script.js"></script>
+</body>
+</html>
